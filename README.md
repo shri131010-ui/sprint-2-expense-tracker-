@@ -1,6 +1,6 @@
 Important Links--
 
-Live Website: (https://incomparable-jalebi-162835.netlify.app/)
+Live Website: (http://sprint-2-expense-tracker.vercel.app/)
 # Sprint 2 - Expense Tracker
 
 ## What I Learned
