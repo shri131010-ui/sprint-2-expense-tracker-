@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense-Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card"><!-- user input dega-->
+        <h1>  Expense Tracker</h1>
+        </header>
+        <form class="expenseForm">
+            <div class="salary-row">
+            <input type ="number"  placeholder="Total Salary"  id="salary-Input">
+            <button  type="button" id="updateSalary">Update </button>
+            </div>
+            <input type ="text"  placeholder=" Expense Name"  id="Expense-Name">
+            
+            <input type ="number"  placeholder="Expense Amount" id="Expense-Amount">
+            
+            <button type="submit" id ="addbtn">  Add Expense</button>
+           </form>
+        </card>
+        <!--   storing user values/inputs-->
+           <main>
+           <div class="output ">
+         <h3 id="totalSalary"> Total Salary: &#8377;0 </h3>
+         
+            <h3 id ="expenses"> Expensese: </h3>
+            <ul id="expenseList"></ul>
+        
+        
+            <h3 id="total-expense"> Total-Expenses: &#8377;0 </h3>
+            <h3 id ="remainingBalance"> Remaining Balance: &#8377;0</h3>
+
+            <!--  waring -msg -->
+              <p id ="warningMsg"> </p>
+            <p id="errorMsg"></p>
+         </div>
+ 
+
+           </main>
+</body>
+<script src="code.js"  defer> </script>
+</html>

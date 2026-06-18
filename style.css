@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.card{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 0 auto;
+    width: 380px;
+     box-shadow: 
+        3px 3px 10px rgba(0,0,0,0.12);
+        border: 2px solid rgba(255,255,255,0.08);
+        background-color: #f2f7f4;
+}
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 800px;
+    background-color: #0f172a;
+}
+
+h1{
+     text-align: center;
+    margin-top: 6vh;
+    margin-bottom: 5vh;
+}
+body{
+    padding-top:  40px;
+}
+.expenseForm{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 300px;
+    margin: 0 auto;
+}
+#addbtn{
+    background-color: #0ce89e;
+    color: rgb(34, 32, 32);
+    border: none;
+    height: 40px;
+    padding:  8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+    align-self: center;
+    margin-bottom: 15px;
+}
+#expenseList{
+    margin: 5px 0;
+    padding-left: 20px;
+}
+#addbtn:hover{
+    opacity: 0.9;
+}
+
+.expenseForm input{
+    border: #2f4b8b solid 1.5px;
+    height: 38px;
+    padding-left: 8px;
+}
+
+.output{
+    margin-left: 20px;
+    text-align: left;
+}
+#warningMsg{
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.salary-row{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.salary-row input{
+    flex: 1;
+}
+
+#updateSalary{
+     height:30px;
+    background-color: #2563eb;
+    color: white;
+    white-space: nowrap;
+    border-radius: 4px;
+    border: none;
+
+}
