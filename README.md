@@ -1,6 +1,6 @@
 Important Links--
  
-Live Website: (http://sprint-2-expense-tracker.vercel.app/)
+Live Website: (https://sprint-2-expense-tracker-fzvm.vercel.app/)
 # Sprint 2 - Expense Tracker
 
 ## What I Learned
